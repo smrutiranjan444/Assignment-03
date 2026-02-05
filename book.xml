@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<book xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="book.xsd"
+      isbn="1234567890">
+
+<title>Lord of the Rings</title>
+<author>J.R.R Tolkien</author>
+
+<character>
+    <name king-of="Gondor">Aragorn</name>
+    <type>Men</type>
+    <location>Middle-earth</location>
+</character>
+
+<character>
+    <name>Legolas</name>
+    <type>Elves</type>
+    <location>Middle-earth</location>
+</character>
+
+</book>
+

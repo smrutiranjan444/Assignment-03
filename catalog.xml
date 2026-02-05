@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+
+<CATALOG>
+    <PRODUCT NAME="Hammer" CATEGORY="HandTool" PARTNUM="H001" PLANT="Chicago" INVENTORY="InStock">
+        
+        <SPECIFICATIONS WEIGHT="2kg" POWER="Manual">
+            Heavy duty hammer
+        </SPECIFICATIONS>
+
+        <OPTIONS FINISH="Metal" ADAPTER="Included" CASE="HardShell">
+            Standard Options
+        </OPTIONS>
+
+        <PRICE>500</PRICE>
+        <PRICE>550</PRICE>
+
+        <NOTES>Best Quality</NOTES>
+        
+    </PRODUCT>
+</CATALOG>
+

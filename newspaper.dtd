@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE Newspaper [
+  <!ELEMENT Newspaper (Article+)>
+  <!ELEMENT Article (Headline, Byline, Lead, Body, Notes)>
+  <!ATTLIST Article
+      Author CDATA #REQUIRED
+      Editor CDATA #REQUIRED
+      Date CDATA #IMPLIED
+      Edition CDATA #IMPLIED>
+  <!ELEMENT Headline (#PCDATA)>
+  <!ELEMENT Byline (#PCDATA)>
+  <!ELEMENT Lead (#PCDATA)>
+  <!ELEMENT Body (#PCDATA)>
+  <!ELEMENT Notes (#PCDATA)>
+]>

@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+
+<!DOCTYPE Newspaper SYSTEM "newspaper.dtd">
+
+<Newspaper>
+    <Article Author="Amit" Editor="Raj" Date="05-02-2026" Edition="Morning">
+
+        <Headline>Technology Growth</Headline>
+        <Byline>By Tech Desk</Byline>
+        <Lead>Technology is expanding rapidly.</Lead>
+        <Body>New AI tools are being developed daily.</Body>
+        <Notes>End of article</Notes>
+
+    </Article>
+</Newspaper>
+
